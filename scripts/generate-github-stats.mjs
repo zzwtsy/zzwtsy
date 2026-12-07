@@ -567,7 +567,7 @@ function renderStats(stats, year, theme, owner = OWNER) {
       ${row.icon}
     </g>
     <text x="22" y="0" class="row-label">${escapeXml(row.label)}</text>
-    <text x="236" y="0" class="row-value">${formatNumber(row.value)}</text>
+    <text x="326" y="0" text-anchor="end" class="row-value">${formatNumber(row.value)}</text>
   </g>`;
     })
     .join("");
@@ -578,7 +578,7 @@ function renderStats(stats, year, theme, owner = OWNER) {
   const dashOffset = circumference * (1 - Math.min(1, Math.max(0.05, progress)));
 
   const rankSvg = `
-  <g transform="translate(402, 132)">
+  <g transform="translate(408, 132)">
     <circle r="${radius}" fill="none" stroke="${theme.ringTrack}" stroke-width="6"/>
     <circle r="${radius}"
             fill="none"
