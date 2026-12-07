@@ -44,9 +44,6 @@
     width="49%"
     src="https://raw.githubusercontent.com/zzwtsy/zzwtsy/stats/assets/github-stats/stats-light.svg#gh-light-mode-only"
   />
-</p>
-
-<p align="center">
   <img
     width="49%"
     src="https://raw.githubusercontent.com/zzwtsy/zzwtsy/stats/assets/github-stats/languages-dark.svg#gh-dark-mode-only"
