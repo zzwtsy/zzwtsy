@@ -25,12 +25,12 @@
 ## Tech Stack
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=f0f6fc" alt="Rust" />
+  <img src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=f0f6fc" alt="Linux" />
 </p>
 
 ## GitHub Statistics
@@ -38,18 +38,22 @@
 <p align="center">
   <img
     width="49%"
+    alt="GitHub Stats (Dark)"
     src="https://raw.githubusercontent.com/zzwtsy/zzwtsy/stats/assets/github-stats/stats-dark.svg#gh-dark-mode-only"
   />
   <img
     width="49%"
+    alt="GitHub Stats (Light)"
     src="https://raw.githubusercontent.com/zzwtsy/zzwtsy/stats/assets/github-stats/stats-light.svg#gh-light-mode-only"
   />
   <img
     width="49%"
+    alt="Most Used Languages (Dark)"
     src="https://raw.githubusercontent.com/zzwtsy/zzwtsy/stats/assets/github-stats/languages-dark.svg#gh-dark-mode-only"
   />
   <img
     width="49%"
+    alt="Most Used Languages (Light)"
     src="https://raw.githubusercontent.com/zzwtsy/zzwtsy/stats/assets/github-stats/languages-light.svg#gh-light-mode-only"
   />
 </p>
