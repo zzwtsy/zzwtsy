@@ -14,8 +14,6 @@
   <a href="https://github.com/zzwtsy?tab=stars">Stars</a>
 </p>
 
----
-
 ## About Me
 
 - Building practical tools across AI, systems and automation.
