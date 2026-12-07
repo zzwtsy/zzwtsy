@@ -38,13 +38,22 @@
 <p align="center">
   <img
     width="49%"
-    src="https://github-readme-stats.yumdeb.top/api?username=zzwtsy&count_private=true&show_icons=true&hide_border=true&theme=transparent"
-    alt="GitHub Statistics"
+    src="https://raw.githubusercontent.com/zzwtsy/zzwtsy/stats/assets/github-stats/stats-dark.svg#gh-dark-mode-only"
   />
   <img
     width="49%"
-    src="https://github-readme-stats.yumdeb.top/api/top-langs/?username=zzwtsy&layout=compact&theme=transparent&langs_count=6&hide_border=true&exclude_repo=kernel_xiaomi_alioth,Student-Management-System,i5-10400F_TUF-GAMING-B460M-PLUS,zzwtsy.github.io,github-readme-stats"
-    alt="Most Used Languages"
+    src="https://raw.githubusercontent.com/zzwtsy/zzwtsy/stats/assets/github-stats/stats-light.svg#gh-light-mode-only"
+  />
+</p>
+
+<p align="center">
+  <img
+    width="49%"
+    src="https://raw.githubusercontent.com/zzwtsy/zzwtsy/stats/assets/github-stats/languages-dark.svg#gh-dark-mode-only"
+  />
+  <img
+    width="49%"
+    src="https://raw.githubusercontent.com/zzwtsy/zzwtsy/stats/assets/github-stats/languages-light.svg#gh-light-mode-only"
   />
 </p>
 

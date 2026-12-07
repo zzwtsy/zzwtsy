@@ -1,0 +1,53 @@
+
+name: Update GitHub Profile Statistics
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: "17 2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: github-profile-stats
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      - name: Generate statistics
+        run: node scripts/generate-github-stats.mjs
+        env:
+          GH_OWNER: ${{ github.repository_owner }}
+
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+          GH_CONTRIBUTIONS_TOKEN: ${{ secrets.GH_CONTRIBUTIONS_TOKEN }}
+
+          GH_ORGS: ${{ vars.GH_ORGS }}
+          GH_EXCLUDED_REPOS: ${{ vars.GH_EXCLUDED_REPOS }}
+          GH_EXCLUDE_ARCHIVED: ${{ vars.GH_EXCLUDE_ARCHIVED || 'false' }}
+
+      - name: Publish statistics
+        uses: actions/github-script@v9.0.0
+        with:
+          github-token: ${{ github.token }}
+          retries: 3
+          script: |
+            const publish = require("./scripts/publish-stats.cjs");
+            await publish({ github, context, core });
