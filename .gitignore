@@ -1,0 +1,10 @@
+# Generated statistics are published to the stats branch.
+**/assets/github-stats/
+
+# Local environment variables and credentials.
+.env
+.env.*
+!.env.example
+
+# macOS metadata.
+.DS_Store
