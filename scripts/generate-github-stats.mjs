@@ -369,10 +369,6 @@ function filterRepositories(repositories) {
   console.log(`Included: ${included.length}`);
   console.log(`Excluded: ${excluded.length}`);
 
-  if (excluded.length) {
-    console.log(excluded.join("\n"));
-  }
-
   return included;
 }
 
