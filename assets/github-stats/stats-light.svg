@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="480"
+     height="220"
+     viewBox="0 0 480 220"
+     role="img"
+     aria-label="zzwtsy&apos;s GitHub Stats">
+  <title>zzwtsy&apos;s GitHub Stats</title>
+  <defs>
+    <style>
+      .title { font: 700 19px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0969da; }
+      .row-label { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #57606a; }
+      .row-value { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0550ae; font-variant-numeric: tabular-nums; }
+      .rank-text { font: 700 26px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0550ae; }
+      .lang-name { font: 400 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #24292f; }
+      .lang-pct  { font: 400 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #24292f; font-variant-numeric: tabular-nums; }
+      .empty-text { font: 400 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #57606a; }
+    </style>
+    
+  </defs>
+
+  <rect x="0.5" y="0.5"
+        width="479"
+        height="219"
+        rx="12"
+        fill="transparent"
+        stroke="#d0d7de"/>
+
+  <text x="24" y="38" class="title">zzwtsy&apos;s GitHub Stats</text>
+
+  
+  <g transform="translate(24, 74)">
+    <g transform="translate(0, -11) scale(0.88)" fill="#0969da">
+      <path d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>
+    </g>
+    <text x="22" y="0" class="row-label">Total Stars Earned:</text>
+    <text x="326" y="0" text-anchor="end" class="row-value">23</text>
+  </g>
+  <g transform="translate(24, 103)">
+    <g transform="translate(0, -11) scale(0.88)" fill="#0969da">
+      <path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-3.5a.75.75 0 0 1 .75.75v2.69l1.78 1.78a.75.75 0 1 1-1.06 1.06l-2-2A.75.75 0 0 1 7.25 8V5.25A.75.75 0 0 1 8 4.5Z"/>
+    </g>
+    <text x="22" y="0" class="row-label">Total Commits (2026):</text>
+    <text x="326" y="0" text-anchor="end" class="row-value">722</text>
+  </g>
+  <g transform="translate(24, 132)">
+    <g transform="translate(0, -11) scale(0.88)" fill="#0969da">
+      <path d="M1.5 3.25a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25Zm5.677-.177L9.573.677A.25.25 0 0 1 10 .854V2.5h1A2.5 2.5 0 0 1 13.5 5v5.628a2.251 2.251 0 1 1-1.5 0V5a1 1 0 0 0-1-1h-1v1.646a.25.25 0 0 1-.427.177L7.177 3.423a.25.25 0 0 1 0-.354Z"/>
+    </g>
+    <text x="22" y="0" class="row-label">Total PRs:</text>
+    <text x="326" y="0" text-anchor="end" class="row-value">55</text>
+  </g>
+  <g transform="translate(24, 161)">
+    <g transform="translate(0, -11) scale(0.88)" fill="#0969da">
+      <path d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z"/><path d="M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/>
+    </g>
+    <text x="22" y="0" class="row-label">Total Issues:</text>
+    <text x="326" y="0" text-anchor="end" class="row-value">3</text>
+  </g>
+  <g transform="translate(24, 190)">
+    <g transform="translate(0, -11) scale(0.88)" fill="#0969da">
+      <path d="M0 1.75A.75.75 0 0 1 .75 1h4.253c1.227 0 2.317.59 3 1.501A3.743 3.743 0 0 1 11.006 1h4.245a.75.75 0 0 1 .75.75v10.5a.75.75 0 0 1-.75.75h-4.507a2.25 2.25 0 0 0-1.591.659l-.622.621a.75.75 0 0 1-1.06 0l-.622-.621A2.25 2.25 0 0 0 5.258 13H.75a.75.75 0 0 1-.75-.75Zm7.251 10.324.004-5.073-.002-2.253A2.25 2.25 0 0 0 5 2.5H1.5v9h3.757c.723 0 1.425.256 1.994.574ZM8.755 4.75l-.004 7.322a3.752 3.752 0 0 1 1.992-.572H14.5v-9h-3.495a2.25 2.25 0 0 0-2.25 2.25Z"/>
+    </g>
+    <text x="22" y="0" class="row-label">Contributed to (last year):</text>
+    <text x="326" y="0" text-anchor="end" class="row-value">41</text>
+  </g>
+
+  <g transform="translate(408, 132)">
+    <circle r="36" fill="none" stroke="rgba(175, 184, 193, 0.3)" stroke-width="6"/>
+    <circle r="36"
+            fill="none"
+            stroke="#0969da"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-dasharray="226.19"
+            stroke-dashoffset="63.33"
+            transform="rotate(-90)"/>
+    <text x="0" y="9" text-anchor="middle" class="rank-text">A</text>
+  </g>
+</svg>

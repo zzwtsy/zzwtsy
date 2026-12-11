@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="480"
+     height="220"
+     viewBox="0 0 480 220"
+     role="img"
+     aria-label="Most Used Languages">
+  <title>Most Used Languages</title>
+  <defs>
+    <style>
+      .title { font: 700 19px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #006aff; }
+      .row-label { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #5c768d; }
+      .row-value { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #2b7a8c; font-variant-numeric: tabular-nums; }
+      .rank-text { font: 700 26px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #2b7a8c; }
+      .lang-name { font: 400 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #5c768d; }
+      .lang-pct  { font: 400 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #5c768d; font-variant-numeric: tabular-nums; }
+      .empty-text { font: 400 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #486075; }
+    </style>
+    
+    <clipPath id="lang-bar-clip">
+      <rect x="24" y="62" width="432" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <rect x="0.5" y="0.5"
+        width="479"
+        height="219"
+        rx="12"
+        fill="transparent"
+        stroke="#1b3248"/>
+
+  <text x="24" y="38" class="title">Most Used Languages</text>
+
+  
+  <rect x="24" y="62" width="432" height="12" rx="6" fill="rgba(136, 153, 166, 0.2)"/>
+  <g clip-path="url(#lang-bar-clip)">
+    <rect x="24.00" y="62" width="147.34" height="12" fill="#3178c6"/><rect x="170.84" y="62" width="80.69" height="12" fill="#e34c26"/><rect x="251.03" y="62" width="57.06" height="12" fill="#dea584"/><rect x="307.60" y="62" width="52.85" height="12" fill="#A97BFF"/><rect x="359.94" y="62" width="42.83" height="12" fill="#3572A5"/><rect x="402.27" y="62" width="22.30" height="12" fill="#b07219"/><rect x="424.07" y="62" width="31.93" height="12" fill="#484f58"/>
+  </g>
+  
+  <g transform="translate(31, 108)">
+    <circle cx="0" cy="-5" r="6.5" fill="#3178c6"/>
+    <text x="17" y="0" class="lang-name">
+      TypeScript <tspan class="lang-pct">33.99%</tspan>
+    </text>
+  </g>
+  <g transform="translate(253, 108)">
+    <circle cx="0" cy="-5" r="6.5" fill="#e34c26"/>
+    <text x="17" y="0" class="lang-name">
+      HTML <tspan class="lang-pct">18.56%</tspan>
+    </text>
+  </g>
+  <g transform="translate(31, 146)">
+    <circle cx="0" cy="-5" r="6.5" fill="#dea584"/>
+    <text x="17" y="0" class="lang-name">
+      Rust <tspan class="lang-pct">13.09%</tspan>
+    </text>
+  </g>
+  <g transform="translate(253, 146)">
+    <circle cx="0" cy="-5" r="6.5" fill="#A97BFF"/>
+    <text x="17" y="0" class="lang-name">
+      Kotlin <tspan class="lang-pct">12.12%</tspan>
+    </text>
+  </g>
+  <g transform="translate(31, 184)">
+    <circle cx="0" cy="-5" r="6.5" fill="#3572A5"/>
+    <text x="17" y="0" class="lang-name">
+      Python <tspan class="lang-pct">9.80%</tspan>
+    </text>
+  </g>
+  <g transform="translate(253, 184)">
+    <circle cx="0" cy="-5" r="6.5" fill="#b07219"/>
+    <text x="17" y="0" class="lang-name">
+      Java <tspan class="lang-pct">5.05%</tspan>
+    </text>
+  </g>
+</svg>
